@@ -1,0 +1,799 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="description" content="Plan maestro de Google Ads para Central Pets Perú: estructura de campañas, anuncios, medición y presupuesto.">
+<meta name="color-scheme" content="light dark">
+<style>*,*::before,*::after{box-sizing:border-box}body{margin:0}img{max-width:100%}</style>
+<title>Plan Google Ads — Central Pets Perú</title>
+<style>
+  :root{
+    --bg:#F7F5F1; --panel:#FFFFFF; --panel2:#F0EDE6; --ink:#26221B; --muted:#6E675C; --line:#E3DED4;
+    --accent:#A66A1F; --accent-ink:#7A4C12; --deep:#175E54; --ok:#2E7D4F; --ok-bg:#EDF6F0;
+    --warn:#B3372E; --warn-bg:#FBEFED; --chip:#F3EEE4; --mono:Consolas,"Courier New",monospace;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#1B1814; --panel:#242019; --panel2:#2C2720; --ink:#EDE7DB; --muted:#A79E8F; --line:#3A342A;
+      --accent:#D99A45; --accent-ink:#E8B76B; --deep:#4FB3A4; --ok:#6FC492; --ok-bg:#22322A;
+      --warn:#E4756A; --warn-bg:#3A2522; --chip:#2E2921;
+    }
+  }
+  :root[data-theme="light"]{
+    --bg:#F7F5F1; --panel:#FFFFFF; --panel2:#F0EDE6; --ink:#26221B; --muted:#6E675C; --line:#E3DED4;
+    --accent:#A66A1F; --accent-ink:#7A4C12; --deep:#175E54; --ok:#2E7D4F; --ok-bg:#EDF6F0;
+    --warn:#B3372E; --warn-bg:#FBEFED; --chip:#F3EEE4;
+  }
+  :root[data-theme="dark"]{
+    --bg:#1B1814; --panel:#242019; --panel2:#2C2720; --ink:#EDE7DB; --muted:#A79E8F; --line:#3A342A;
+    --accent:#D99A45; --accent-ink:#E8B76B; --deep:#4FB3A4; --ok:#6FC492; --ok-bg:#22322A;
+    --warn:#E4756A; --warn-bg:#3A2522; --chip:#2E2921;
+  }
+  html{scroll-behavior:smooth}
+  body{background:var(--bg); color:var(--ink); font-family:"Segoe UI",system-ui,-apple-system,sans-serif; line-height:1.55; margin:0; padding:0 20px 80px;}
+  .wrap{max-width:960px; margin:0 auto;}
+  header.hero{padding:56px 0 8px;}
+  .eyebrow{font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--accent); font-weight:600;}
+  h1{font-family:Georgia,"Times New Roman",serif; font-size:clamp(30px,5vw,44px); line-height:1.12; margin:10px 0 12px; text-wrap:balance; font-weight:700;}
+  .sub{color:var(--muted); font-size:17px; max-width:64ch; margin:0 0 20px;}
+  .metachips{display:flex; flex-wrap:wrap; gap:8px; margin-bottom:8px;}
+  .metachips span{background:var(--chip); border:1px solid var(--line); border-radius:999px; padding:4px 12px; font-size:13px;}
+  nav.toc{position:sticky; top:0; z-index:20; background:var(--bg); padding:10px 0; border-bottom:1px solid var(--line); display:flex; gap:6px; overflow-x:auto; margin-bottom:34px;}
+  nav.toc a{white-space:nowrap; font-size:13px; color:var(--muted); text-decoration:none; padding:5px 11px; border-radius:999px; border:1px solid transparent;}
+  nav.toc a:hover, nav.toc a:focus-visible{color:var(--ink); border-color:var(--line); background:var(--panel);}
+  section{margin:0 0 54px;}
+  .secnum{font-family:var(--mono); color:var(--accent); font-size:13px; letter-spacing:.06em;}
+  h2{font-family:Georgia,serif; font-size:26px; margin:4px 0 6px; text-wrap:balance;}
+  .seclede{color:var(--muted); max-width:70ch; margin:0 0 18px;}
+  h3{font-size:16px; margin:26px 0 8px;}
+  p{max-width:72ch;}
+  a{color:var(--deep);}
+  .card{background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:18px 20px; margin:0 0 14px;}
+  .grid2{display:grid; grid-template-columns:repeat(auto-fit,minmax(270px,1fr)); gap:14px;}
+  .grid3{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px;}
+  .verdict{display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:10px; overflow:hidden; margin:18px 0;}
+  .verdict div{background:var(--panel); padding:14px 16px;}
+  .verdict b{display:block; font-size:22px; font-family:Georgia,serif; color:var(--accent-ink);}
+  .verdict small{color:var(--muted); font-size:12.5px; line-height:1.35; display:block; margin-top:2px;}
+  .alert{border-left:4px solid var(--warn); background:var(--warn-bg); border-radius:0 10px 10px 0; padding:14px 18px; margin:14px 0;}
+  .alert b:first-child{color:var(--warn);}
+  .good{border-left:4px solid var(--ok); background:var(--ok-bg); border-radius:0 10px 10px 0; padding:14px 18px; margin:14px 0;}
+  .good b:first-child{color:var(--ok);}
+  .tablewrap{overflow-x:auto; border:1px solid var(--line); border-radius:10px; margin:12px 0;}
+  table{border-collapse:collapse; width:100%; font-size:14px; background:var(--panel);}
+  th{background:var(--panel2); text-align:left; padding:9px 12px; font-size:12.5px; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); border-bottom:1px solid var(--line); white-space:nowrap;}
+  td{padding:9px 12px; border-bottom:1px solid var(--line); vertical-align:top;}
+  tr:last-child td{border-bottom:none;}
+  td.num, .mono{font-family:var(--mono); font-variant-numeric:tabular-nums;}
+  .kw{font-family:var(--mono); font-size:13px;}
+  .match{font-size:11.5px; border:1px solid var(--line); border-radius:4px; padding:1px 6px; color:var(--muted); white-space:nowrap;}
+  .match.exacta{color:var(--accent-ink); border-color:var(--accent);}
+  .pill{display:inline-block; font-size:11.5px; font-weight:600; letter-spacing:.05em; text-transform:uppercase; border-radius:4px; padding:2px 8px;}
+  .pill.ok{background:var(--ok-bg); color:var(--ok);}
+  .pill.no{background:var(--warn-bg); color:var(--warn);}
+  .pill.mid{background:var(--chip); color:var(--accent-ink);}
+  details{background:var(--panel); border:1px solid var(--line); border-radius:10px; margin:0 0 10px; overflow:hidden;}
+  details summary{cursor:pointer; padding:13px 18px; font-weight:600; list-style:none; display:flex; justify-content:space-between; gap:10px; align-items:center;}
+  details summary::after{content:"+"; font-family:var(--mono); color:var(--muted); font-size:18px;}
+  details[open] summary::after{content:"–";}
+  details summary:hover{background:var(--panel2);}
+  details .inner{padding:2px 18px 16px; border-top:1px solid var(--line);}
+  details summary .url{font-family:var(--mono); font-weight:400; font-size:12px; color:var(--muted);}
+  ul.lines{list-style:none; padding:0; margin:8px 0; columns:2; column-gap:28px;}
+  ul.lines li{font-size:13.5px; padding:3px 0; break-inside:avoid; display:flex; justify-content:space-between; gap:10px; border-bottom:1px dotted var(--line);}
+  ul.lines li .count{font-family:var(--mono); font-size:11px; color:var(--muted); flex-shrink:0;}
+  ul.lines li .count.over{color:var(--warn); font-weight:700;}
+  ul.descs{list-style:none; padding:0; margin:8px 0;}
+  ul.descs li{font-size:13.5px; padding:5px 0; display:flex; justify-content:space-between; gap:10px; border-bottom:1px dotted var(--line);}
+  ul.descs li .count{font-family:var(--mono); font-size:11px; color:var(--muted); flex-shrink:0;}
+  .lbl{font-size:11.5px; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); font-weight:600; margin:14px 0 2px;}
+  pre.paste{background:var(--panel2); border:1px solid var(--line); border-radius:8px; padding:14px 16px; font-family:var(--mono); font-size:13px; line-height:1.7; overflow-x:auto; white-space:pre; margin:8px 0;}
+  .copybtn{font-size:12px; font-family:inherit; background:var(--chip); color:var(--ink); border:1px solid var(--line); border-radius:6px; padding:4px 12px; cursor:pointer;}
+  .copybtn:hover{border-color:var(--accent);}
+  .copybtn:focus-visible{outline:2px solid var(--accent); outline-offset:2px;}
+  .chips{display:flex; flex-wrap:wrap; gap:7px; margin:8px 0;}
+  .chips span{background:var(--chip); border:1px solid var(--line); border-radius:6px; padding:4px 10px; font-size:13px;}
+  ol.steps{padding-left:0; counter-reset:step; list-style:none; margin:12px 0;}
+  ol.steps li{counter-increment:step; position:relative; padding:0 0 14px 44px; font-size:14px;}
+  ol.steps li::before{content:counter(step); position:absolute; left:0; top:0; width:28px; height:28px; border-radius:50%; background:var(--panel2); border:1px solid var(--line); color:var(--accent-ink); font-family:var(--mono); font-size:13px; display:flex; align-items:center; justify-content:center;}
+  ol.steps li b{display:block;}
+  .scenario{border:1px solid var(--line); border-radius:10px; background:var(--panel); padding:18px 20px; display:flex; flex-direction:column; gap:6px;}
+  .scenario.reco{border-color:var(--accent); box-shadow:0 0 0 1px var(--accent);}
+  .scenario .price{font-family:Georgia,serif; font-size:28px; color:var(--accent-ink);}
+  .scenario .tag{font-size:11px; text-transform:uppercase; letter-spacing:.08em; font-weight:700; color:var(--accent);}
+  .scenario p{font-size:13.5px; color:var(--muted); margin:4px 0 0;}
+  .kpitable td:first-child{font-weight:600;}
+  .timeline{border-left:2px solid var(--line); margin:14px 0 0 6px; padding-left:22px; display:flex; flex-direction:column; gap:18px;}
+  .timeline .t{position:relative;}
+  .timeline .t::before{content:""; position:absolute; left:-28px; top:5px; width:10px; height:10px; border-radius:50%; background:var(--accent); border:2px solid var(--bg);}
+  .timeline .t b{display:block; font-size:14.5px;}
+  .timeline .t ul{margin:6px 0 0; padding-left:18px; font-size:13.5px; color:var(--muted);}
+  .timeline .t ul li{margin-bottom:4px;}
+  .foot{border-top:1px solid var(--line); margin-top:60px; padding-top:18px; color:var(--muted); font-size:12.5px;}
+  .foot a{color:var(--muted);}
+  .compet td:first-child{font-weight:600; white-space:nowrap;}
+  .src{font-size:12.5px; color:var(--muted); columns:2; column-gap:28px;}
+  .src li{margin-bottom:5px; break-inside:avoid;}
+  @media (max-width:640px){ ul.lines{columns:1;} .src{columns:1;} }
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto;} }
+</style>
+<style>
+  .themebtn{position:fixed; right:16px; bottom:16px; z-index:50; background:var(--panel); color:var(--ink);
+    border:1px solid var(--line); border-radius:999px; padding:9px 15px; font:inherit; font-size:13px;
+    cursor:pointer; box-shadow:0 2px 10px rgba(0,0,0,.12);}
+  .themebtn:hover{border-color:var(--accent);}
+  .themebtn:focus-visible{outline:2px solid var(--accent); outline-offset:2px;}
+  @media print{ .themebtn,nav.toc{display:none!important} details{break-inside:avoid} details>.inner{display:block!important} }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+<header class="hero">
+  <div class="eyebrow">Central Pets Perú · centralpetsperu.com · Agosto 2026</div>
+  <h1>Plan maestro de Google Ads</h1>
+  <p class="sub">Todo lo necesario para lanzar, medir y escalar la campaña que apunta al puesto&nbsp;#1 en venta de cachorros de raza en el Perú: políticas verificadas, competencia real analizada, 5 campañas estructuradas, 18 juegos de anuncios listos para pegar y un calendario de 90 días.</p>
+  <div class="metachips">
+    <span>🎯 Objetivo: #1 en ventas Perú</span>
+    <span>💰 Recomendado: S/85/día</span>
+    <span>📱 Cierre por WhatsApp</span>
+    <span>🏪 Tienda a 1 cuadra de Plaza Norte</span>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Secciones">
+  <a href="#resumen">Resumen</a>
+  <a href="#politicas">Políticas</a>
+  <a href="#competencia">Competencia</a>
+  <a href="#mercado">Mercado</a>
+  <a href="#estructura">Estructura</a>
+  <a href="#negativas">Negativas</a>
+  <a href="#anuncios">Anuncios</a>
+  <a href="#extensiones">Extensiones</a>
+  <a href="#medicion">Medición</a>
+  <a href="#presupuesto">Presupuesto</a>
+  <a href="#checklist">Checklist</a>
+</nav>
+
+<!-- ============ RESUMEN ============ -->
+<section id="resumen">
+  <div class="secnum">01</div>
+  <h2>Resumen ejecutivo</h2>
+  <p class="seclede">Tus 25 palabras clave eran un buen punto de partida; este plan las convierte en una cuenta completa y les corrige los tres puntos ciegos que costaban dinero.</p>
+
+  <div class="verdict">
+    <div><b>5</b><small>campañas de Búsqueda separadas por ticket y ROAS</small></div>
+    <div><b>30+</b><small>grupos de anuncios, uno por raza con su URL exacta</small></div>
+    <div><b>18</b><small>anuncios RSA redactados y validados (límites de caracteres ✓)</small></div>
+    <div><b>~85</b><small>leads de WhatsApp/mes proyectados con S/85/día</small></div>
+    <div><b>~9x</b><small>ROAS estimado en escenario recomendado (mes 2-3)</small></div>
+  </div>
+
+  <div class="grid3">
+    <div class="card"><b>✅ Vía libre en Búsqueda.</b><br>Verificado con las políticas oficiales de Google: anunciar cachorros de criadero legal en anuncios de <i>Búsqueda</i> está permitido. Lo que <b>no</b> se puede: subirlos al feed de Merchant Center (Shopping/PMax). Detalle en la sección 02.</div>
+    <div class="card"><b>🏪 Tu arma secreta es la tienda.</b><br>Analizamos 8 competidores reales: <b>ninguno</b> tiene tienda física abierta al público — todos venden "previa cita" desde casas sin dirección clara. "Visítanos a una cuadra de Plaza Norte" es un claim que nadie más puede copiar.</div>
+    <div class="card"><b>📐 Medir antes de gastar.</b><br>Tu venta se cierra por WhatsApp, no por carrito. Sin la conversión de "clic a WhatsApp" configurada, Google optimiza a ciegas. La sección 09 trae la instalación paso a paso; es la primera tarea del checklist.</div>
+  </div>
+
+  <div class="alert"><b>Corrección a tu lista original:</b> la keyword <b>"Maltipoo cachorro precio" no debe activarse</b> — no existe página de Maltipoo en tu web, y pagar por ese clic para aterrizar en otra raza destruye el nivel de calidad y huele a "puppy scam" para Google. Queda como negativa temporal hasta que crees la ficha del producto. Además, "Teckel" apunta a <span class="mono">/product/salchicha/</span> y "Shih Tzu" a <span class="mono">/product/shitzu/</span> — el plan ya usa tus URLs reales.</div>
+</section>
+
+<!-- ============ POLITICAS ============ -->
+<section id="politicas">
+  <div class="secnum">02</div>
+  <h2>Reglas de juego: políticas de Google verificadas</h2>
+  <p class="seclede">Investigado directamente en las páginas oficiales de <span class="mono">support.google.com</span>. Este nicho tiene un riesgo real de suspensión de cuenta si se ignoran estas reglas — leer antes de crear la cuenta.</p>
+
+  <div class="tablewrap"><table>
+    <tr><th>Superficie</th><th>Veredicto</th><th>Regla que aplica</th></tr>
+    <tr><td>Búsqueda (Search)</td><td><span class="pill ok">Permitido</span></td><td>Ninguna política prohíbe vender animales domésticos de criadero legal. Aplican las generales: crueldad animal, especies protegidas, tergiversación, leyes locales.</td></tr>
+    <tr><td>Shopping / Merchant Center</td><td><span class="pill no">No viable</span></td><td>La política "Requisitos legales locales y estándares de seguridad" impone restricciones al transporte de animales vivos: las ofertas se desaprueban y reincidir puede suspender el Merchant Center completo.</td></tr>
+    <tr><td>Performance Max con feed</td><td><span class="pill no">No con cachorros</span></td><td>Hereda las políticas de Merchant Center. Si algún día usan PMax, el feed solo puede tener productos físicos (alimento, accesorios).</td></tr>
+    <tr><td>Display / YouTube / Demand Gen</td><td><span class="pill ok">Permitido</span></td><td>Sin prohibición específica. Ideal para remarketing y video de cachorros reales desde el mes 2-3.</td></tr>
+    <tr><td>Especies silvestres / exóticas</td><td><span class="pill no">Prohibido total</span></td><td>Cero fauna silvestre y cero lenguaje ambiguo ("exóticos", "importados"): puede disparar la política de tráfico de especies.</td></tr>
+  </table></div>
+
+  <h3>El riesgo real: parecer una estafa de cachorros</h3>
+  <p>Google no persigue a los criaderos — persigue los <b>"puppy scams"</b>, y suspende por <i>Tergiversación</i> sin previo aviso. La defensa es verse inequívocamente legítimo:</p>
+  <div class="grid2">
+    <div class="good"><b>Hacer:</b>
+      <ul style="margin:6px 0 0; padding-left:18px; font-size:14px;">
+        <li>Completar la <b>verificación del anunciante</b> apenas se cree la cuenta (RUC, razón social, dirección real)</li>
+        <li>Landing con RUC visible, mapa de la tienda, precios claros, contrato de compraventa y carnet de vacunación</li>
+        <li>Destacar el <b>recojo presencial en tienda</b>; describir el delivery como traslado con bienestar animal (Ley 30407)</li>
+        <li>Fotos y videos de los cachorros <b>reales</b> disponibles, con fecha</li>
+        <li>Ante una desaprobación: <b>apelar</b> desde la cuenta con documentos</li>
+      </ul>
+    </div>
+    <div class="alert"><b>Nunca:</b>
+      <ul style="margin:6px 0 0; padding-left:18px; font-size:14px;">
+        <li>"100% garantizado" o "pedigree asegurado" sin documento que lo respalde</li>
+        <li>El envío del cachorro a distancia como gancho principal del anuncio</li>
+        <li>Cuentas regresivas ni urgencia artificial</li>
+        <li>Fotos de stock que no correspondan al animal real</li>
+        <li>Borrar y recrear campañas o cuentas tras una suspensión (la vuelve permanente)</li>
+      </ul>
+    </div>
+  </div>
+
+  <details><summary>Fuentes oficiales consultadas</summary><div class="inner">
+    <ul class="src">
+      <li><a href="https://support.google.com/adspolicy/answer/6008942" target="_blank" rel="noopener">Políticas de Google Ads (visión general)</a></li>
+      <li><a href="https://support.google.com/adspolicy/answer/6015406" target="_blank" rel="noopener">Contenido inadecuado (crueldad animal / eventos delicados)</a></li>
+      <li><a href="https://support.google.com/adspolicy/answer/16490052" target="_blank" rel="noopener">Crueldad animal y especies protegidas</a></li>
+      <li><a href="https://support.google.com/adspolicy/answer/6020955" target="_blank" rel="noopener">Tergiversación (Misrepresentation)</a></li>
+      <li><a href="https://support.google.com/adspolicy/answer/9703665" target="_blank" rel="noopener">Verificación del anunciante</a></li>
+      <li><a href="https://support.google.com/merchants/answer/6150100" target="_blank" rel="noopener">Merchant Center: requisitos legales y de seguridad (animales vivos)</a></li>
+    </ul>
+  </div></details>
+</section>
+
+<!-- ============ COMPETENCIA ============ -->
+<section id="competencia">
+  <div class="secnum">03</div>
+  <h2>Contra quién compites (y dónde les ganas)</h2>
+  <p class="seclede">Se investigaron los rivales que hoy aparecen en Google por tus keywords. El hallazgo central: es un mercado de sitios clonados sin marca fuerte — el puesto #1 está disponible para quien construya confianza.</p>
+
+  <div class="tablewrap"><table class="compet">
+    <tr><th>Competidor</th><th>Zona</th><th>Precios</th><th>Su gancho</th><th>Su punto débil</th></tr>
+    <tr><td>Lima Pets Perú</td><td>Surco / Cieneguilla</td><td class="num">S/1,700–4,500</td><td>50+ razas, descuentos 7–28%, claim "N°1"</td><td>Sin garantías escritas, imágenes rotas, solo cita previa</td></tr>
+    <tr><td>Cachorros Perú (×2 dominios)</td><td>La Molina</td><td class="num">S/2,500–7,500</td><td>Entrega en &lt;5 horas en Lima</td><td>Garantías vagas, un dominio sin precios, horario corto</td></tr>
+    <tr><td>Happy Pets (×2 dominios)</td><td>Pachacamac</td><td class="num">S/1,500–1,900</td><td>El más barato del mercado formal</td><td>Precio tan bajo que genera dudas; cero certificados</td></tr>
+    <tr><td>Lima OnePets</td><td><b>SMP — tu misma zona</b></td><td class="num">oculta precios</td><td>Única garantía con plazo (cambio 10 días)</td><td>Sin precios: obliga a preguntar; web pobre</td></tr>
+    <tr><td>Alpha Pets Perú</td><td>La Molina</td><td class="num">S/1,800–3,000</td><td>Catálogo calcado al tuyo, "desde el 2000"</td><td>Sin garantías, sin envío claro, solo cita</td></tr>
+    <tr><td>Andina Pets</td><td>Miraflores</td><td class="num">S/2,500–4,000</td><td>Estatus Miraflores, precios tachados</td><td>Solo 4 razas, garantía sin términos</td></tr>
+    <tr><td>Premium Kennel</td><td>"Miraflores" (sin dirección)</td><td class="num">reserva S/200</td><td>SEO agresivo en keywords de precio, delivery gratis</td><td>Todo opaco: ni cachorros ni precios visibles</td></tr>
+    <tr><td>MercadoLibre / Facebook</td><td>Todo Perú</td><td class="num">S/500–2,000</td><td>Precios imbatibles, volumen enorme</td><td>Cero garantías, riesgo real de estafa y mestizos</td></tr>
+  </table></div>
+
+  <h3>Tus 5 diferenciadores para los anuncios</h3>
+  <div class="chips">
+    <span>🏪 Única tienda física abierta al público — a 1 cuadra de Plaza Norte</span>
+    <span>💲 48 razas con precio publicado (la mayoría lo oculta)</span>
+    <span>📋 Reserva formal con S/500 — proceso ordenado, no informal</span>
+    <span>🚚 Recojo en tienda O delivery nacional — nadie ofrece ambas</span>
+    <span>🇵🇪 Empresa formal (Grupo Hanover) vs. desconocidos de Marketplace</span>
+  </div>
+  <div class="alert"><b>Decisión estratégica:</b> no compitas por "barato" — Happy Pets (S/1,500) y Marketplace (S/750) siempre ganarán esa pelea. Tu posición es <b>"precio justo con respaldo real"</b>: en Bulldog Francés eres el más caro del mercado (S/4,400 vs S/3,500–4,000), así que esos anuncios deben justificar el premium con tienda física y compra segura, o esa raza sufrirá en conversión.</div>
+</section>
+
+<!-- ============ MERCADO ============ -->
+<section id="mercado">
+  <div class="secnum">04</div>
+  <h2>Mercado y estacionalidad</h2>
+  <p class="seclede">El mercado peruano de mascotas crece de US$456M (2023) hacia US$680M proyectados (2028); 58% de hogares tiene mascota y de esos, 88% son perros. La demanda base sube todo el año — y tiene dos picos claros.</p>
+
+  <div class="grid3">
+    <div class="card"><b>🎄 Pico mayor: 15 nov – 24 dic</b><p style="font-size:13.5px; color:var(--muted); margin:4px 0 0;">Navidad + gratificación de diciembre (se paga hasta el 15). La ventana de mayor intención de compra del año — subir pujas 20-30% del 1 al 15 de diciembre.</p></div>
+    <div class="card"><b>🎆 Pico 2: 1 – 28 julio</b><p style="font-size:13.5px; color:var(--muted); margin:4px 0 0;">Gratificación de julio + Fiestas Patrias. Liquidez fresca en los hogares formales — reforzar presupuesto la primera quincena.</p></div>
+    <div class="card"><b>📉 Valle: enero – marzo</b><p style="font-size:13.5px; color:var(--muted); margin:4px 0 0;">Post-fiestas y gasto escolar. CPCs más baratos: útil para acumular nivel de calidad e historial a bajo costo.</p></div>
+  </div>
+
+  <h3>Demanda por raza (validar con Keyword Planner al abrir la cuenta)</h3>
+  <p style="font-size:14px;">Top consenso en Perú: <b>Golden Retriever</b> (el #1 en todas las fuentes), <b>Bulldog Francés</b> (además tu mayor ticket), <b>Shih Tzu</b>, <b>Poodle</b>, <b>Schnauzer</b> y <b>Pug</b>; segundo pelotón: Beagle, Cocker, Husky, Yorkshire, Pomerania. Coincide muy bien con tu catálogo.</p>
+  <div class="card"><b>CPC estimado del nicho en Perú: S/0.80 – S/2.50 por clic</b> (mediana ~S/1.50). Derivado del benchmark del sector mascotas en EE.UU. (US$3.97) ajustado al costo peruano (~71% menor), cruzado con rangos de agencias locales. <b>Es una estimación para planificar</b> — el número real saldrá del Planificador de Palabras Clave con la cuenta activa. Dato a favor: el sector mascotas tiene la mejor tasa de conversión de todas las industrias en Search (13–16% en EE.UU.), y Meta/Facebook prohíbe anunciar venta de animales, lo que reduce la competencia pagada en Google.</div>
+</section>
+
+<!-- ============ ESTRUCTURA ============ -->
+<section id="estructura">
+  <div class="secnum">05</div>
+  <h2>Estructura de cuenta: 5 campañas</h2>
+  <p class="seclede">Separadas por ticket y objetivo para que Google no promedie un Bulldog de S/4,400 con un Cocker de S/1,800. Concordancias: lanzar en frase + exacta; abrir amplia solo con 30+ conversiones/mes y Smart Bidding activo. Presupuesto total sugerido: S/205–280/día en régimen pleno (empezar con menos, ver sección 10).</p>
+
+  <details open><summary>PE-SEA-01 · Marca (defensa) <span class="url">~5% presupuesto · S/10-15/día</span></summary><div class="inner">
+    <p style="font-size:14px;">Protege "central pets" de competidores y captura tu tráfico más caliente a CPC de centavos. <b>Nunca pausarla.</b></p>
+    <div class="tablewrap"><table>
+      <tr><th>Grupo</th><th>Keywords</th><th>Destino</th></tr>
+      <tr><td>Marca</td><td class="kw">[central pets] · [central pets peru] · "central pets" · "criadero central pets" · "central pets cachorros"</td><td class="mono">/</td></tr>
+    </table></div>
+  </div></details>
+
+  <details open><summary>PE-SEA-02 · Genéricas de compra <span class="url">~20% · S/40-60/día</span></summary><div class="inner">
+    <p style="font-size:14px;">Demanda transaccional sin raza definida. Añadir aquí como negativas los nombres de raza (para que fluyan a su campaña) y "central pets" (para que la marca entre solo por SEA-01).</p>
+    <div class="tablewrap"><table>
+      <tr><th>Grupo</th><th>Keywords principales</th><th>Destino</th></tr>
+      <tr><td>Compra genérica Lima</td><td class="kw">[venta de cachorros lima] · "criadero de cachorros lima" · "comprar cachorros en lima" · "venta de perros de raza lima"</td><td class="mono">/tienda/</td></tr>
+      <tr><td>Raza pura / Pedigree</td><td class="kw">[comprar cachorro raza pura] · "cachorros con pedigree peru" · "venta perros raza garantizada" · "criadero de perros de raza peru"</td><td class="mono">/tienda/</td></tr>
+      <tr><td>Entrega inmediata</td><td class="kw">"cachorros entrega inmediata" · "cachorros disponibles lima" · "cachorros en venta cerca de mi" · "venta de cachorros plaza norte"</td><td class="mono">/tienda/</td></tr>
+    </table></div>
+  </div></details>
+
+  <details open><summary>PE-SEA-03 · Razas premium (ticket ≥ S/4,000) <span class="url">~30% · S/60-80/día</span></summary><div class="inner">
+    <p style="font-size:14px;">Máximo ROAS absoluto: cada venta de Bulldog vale 2.4× una de Cocker, así que tolera CPC de hasta S/3.50. Es la campaña que se escala primero.</p>
+    <div class="tablewrap"><table>
+      <tr><th>Grupo</th><th>Keywords principales</th><th>Destino</th></tr>
+      <tr><td>Bulldog Francés</td><td class="kw">[bulldog frances precio] · "bulldog frances cachorro venta" · "comprar bulldog frances lima" · "criadero bulldog frances peru" · "cuanto cuesta un bulldog frances"</td><td class="mono">/product/bulldog-frances/</td></tr>
+      <tr><td>Bulldog Inglés</td><td class="kw">"bulldog ingles precio" · "comprar bulldog ingles lima" · "criadero bulldog ingles peru"</td><td class="mono">/product/bulldog-ingles/</td></tr>
+      <tr><td>Pomsky</td><td class="kw">"pomsky precio peru" · "comprar pomsky lima" · "pomsky cachorro venta"</td><td class="mono">/product/pomsky/</td></tr>
+      <tr><td>Samoyedo</td><td class="kw">"samoyedo precio peru" · "samoyedo cachorro venta lima"</td><td class="mono">/product/samoyedo/</td></tr>
+    </table></div>
+  </div></details>
+
+  <details open><summary>PE-SEA-04 · Razas pequeñas y compañía (S/1,800–2,500) <span class="url">~25% · S/50-65/día</span></summary><div class="inner">
+    <p style="font-size:14px;">El mayor volumen de búsqueda del nicho en Lima. Un grupo por raza (STAG) con su landing exacta = nivel de calidad alto y CPC menor.</p>
+    <div class="tablewrap"><table>
+      <tr><th>Grupo</th><th>Keywords principales</th><th>Destino</th></tr>
+      <tr><td>Poodle Toy</td><td class="kw">[precio poodle toy] · "poodle toy rojo venta" · "poodle toy cachorro lima"</td><td class="mono">/product/poodle-toy/</td></tr>
+      <tr><td>Bichón Maltés</td><td class="kw">[bichon maltes cachorro] · "bichon maltes precio lima"</td><td class="mono">/product/bichon-maltes/</td></tr>
+      <tr><td>Bichón Frisé</td><td class="kw">"bichon frise venta" · "bichon frise precio peru"</td><td class="mono">/product/bichon-frise/</td></tr>
+      <tr><td>Yorkshire Terrier</td><td class="kw">[yorkshire terrier toy] · "yorkshire terrier precio lima"</td><td class="mono">/product/yorkshire-terrier/</td></tr>
+      <tr><td>Shih Tzu</td><td class="kw">[shih tzu venta lima] · "shih tzu cachorro precio"</td><td class="mono">/product/shitzu/</td></tr>
+      <tr><td>Chihuahua</td><td class="kw">"chihuahua cabeza manzana" · "chihuahua cachorro venta lima"</td><td class="mono">/product/chihuahua/</td></tr>
+      <tr><td>Pug</td><td class="kw">"pug cachorro en venta" · "pug precio lima" · "pug negro cachorro venta"</td><td class="mono">/product/pug/</td></tr>
+      <tr><td>Schnauzer Mini</td><td class="kw">"schnauzer miniatura venta" · "schnauzer cachorro precio lima"</td><td class="mono">/product/schnauzer/</td></tr>
+      <tr><td>Teckel / Salchicha</td><td class="kw">"cachorro teckel en venta" · "perro salchicha precio lima" · "dachshund cachorro venta"</td><td class="mono">/product/salchicha/</td></tr>
+      <tr><td>Pomerania ⭐nuevo</td><td class="kw">"pomerania precio lima" · "venta de pomerania lima"</td><td class="mono">/product/pomeranian/</td></tr>
+    </table></div>
+  </div></details>
+
+  <details open><summary>PE-SEA-05 · Razas medianas-grandes (S/1,800–2,600) <span class="url">~20% · S/45-60/día</span></summary><div class="inner">
+    <div class="tablewrap"><table>
+      <tr><th>Grupo</th><th>Keywords principales</th><th>Destino</th></tr>
+      <tr><td>Golden Retriever</td><td class="kw">[venta golden retriever cachorro] · "golden retriever precio lima" · "criadero golden retriever lima" · "cuanto cuesta un golden retriever peru"</td><td class="mono">/product/golden-retriever/</td></tr>
+      <tr><td>Labrador</td><td class="kw">"labrador retriever venta" · "labrador cachorro precio lima" · "labrador chocolate cachorro venta"</td><td class="mono">/product/labrador-negro/</td></tr>
+      <tr><td>Husky Siberiano</td><td class="kw">[husky siberiano cachorro] · "husky siberiano precio lima"</td><td class="mono">/product/husky-siberiano/</td></tr>
+      <tr><td>Pastor Alemán</td><td class="kw">"pastor aleman cachorro" · "pastor aleman precio lima" · "criadero pastor aleman peru"</td><td class="mono">/product/pastor-aleman/</td></tr>
+      <tr><td>Rottweiler</td><td class="kw">"rottweiler venta directa" · "rottweiler cachorro precio lima"</td><td class="mono">/product/rottweiler/</td></tr>
+      <tr><td>Beagle Tricolor</td><td class="kw">"beagle tricolor cachorro" · "beagle precio lima"</td><td class="mono">/product/beagle-tricolor/</td></tr>
+      <tr><td>Cocker Spaniel</td><td class="kw">"cocker spaniel cachorro" · "cocker spaniel precio lima"</td><td class="mono">/product/cocker-spaniel/</td></tr>
+      <tr><td>Doberman ⭐nuevo</td><td class="kw">"doberman cachorro venta lima" · "doberman precio peru"</td><td class="mono">/product/doberman/</td></tr>
+      <tr><td>Corgi ⭐nuevo</td><td class="kw">"corgi precio peru" · "comprar corgi lima"</td><td class="mono">/product/corgi/</td></tr>
+      <tr><td>Bóxer / Dálmata ⭐</td><td class="kw">"boxer cachorro venta lima" · "dalmata cachorro precio"</td><td class="mono">/product/boxer/ · /product/dalmata/</td></tr>
+    </table></div>
+    <p style="font-size:13.5px; color:var(--muted);">Labrador: un solo grupo apuntando a labrador-negro con anuncios que mencionan los 3 colores; si supera 50 clics/semana, dividir en 3 grupos por color con su URL exacta. Razas restantes del catálogo (Gran Danés, San Bernardo, American Bully, Alaskan Malamute, Boyero de Berna…) se activan en oleadas mensuales según volumen del Keyword Planner.</p>
+  </div></details>
+
+  <div class="card" style="font-size:14px;"><b>Notas de implementación:</b> nomenclatura <span class="mono">PE-SEA-## | Tema | Calificador</span> · etiquetas <span class="mono">KW-DUENO</span> / <span class="mono">KW-EXPANSION</span> para comparar tus keywords contra las agregadas · idioma español <b>+ inglés</b> (muchos celulares en Perú están en inglés) · solo Red de Búsqueda, sin partners ni Display al inicio · geo por "presencia" (no "interés").</div>
+</section>
+
+<!-- ============ NEGATIVAS ============ -->
+<section id="negativas">
+  <div class="secnum">06</div>
+  <h2>Lista negativa ampliada — lista para pegar</h2>
+  <p class="seclede">Tus 20 grupos + todo lo que quema presupuesto en este nicho. Crear como <b>Lista de palabras clave negativas compartida a nivel de cuenta</b> (Herramientas → Listas de exclusión), en concordancia de frase.</p>
+  <div style="display:flex; justify-content:flex-end;"><button class="copybtn" data-copy="neglist">Copiar lista</button></div>
+  <pre class="paste" id="neglist">adopcion
+adoptar
+en adopcion
+gratis
+regalo
+regalan
+regalado
+donacion
+donar
+rescatado
+rescate
+refugio
+albergue
+protectora
+asociacion
+perrera
+fotos
+imagenes
+dibujos
+dibujo animado
+wallpaper
+fondo de pantalla
+para colorear
+video
+videos
+youtube
+tiktok
+peluche
+peluches
+juguete
+juguetes
+alimento
+comida
+croquetas
+ropa para perros
+collar
+correa
+casa para perro
+veterinaria
+veterinario
+consulta veterinaria
+peluqueria
+peluqueria canina
+baño para perros
+grooming
+guarderia
+hotel para perros
+paseador
+adiestramiento
+entrenamiento
+adiestrador
+como entrenar
+mestizo
+cruza
+cruce
+stud
+monta
+perdido
+extraviado
+encontrado
+casero
+particular
+segunda mano
+cuanto vive
+esperanza de vida
+caracteristicas
+temperamento
+cuidados
+consejos
+enfermedades
+sintomas
+enfermo
+historia
+origen de la raza
+nombres
+nombres para
+significado
+curso
+carrera de veterinaria
+estudiar
+gato
+gatos
+gatito
+conejo
+hamster
+maltipoo
+adulto
+adultos</pre>
+  <div class="grid2">
+    <div class="alert" style="font-size:13.5px;"><b>Ojo — NO negativizar:</b> "pedigree" suelto (bloquearía tu keyword "cachorros con pedigree perú"; las búsquedas de comida Pedigree ya caen con "comida/alimento/croquetas") ni "vacunas" (bloquearía "cachorros con vacunas al día", búsqueda de compra).</div>
+    <div class="card" style="font-size:13.5px;"><b>Decisiones incluidas:</b> "maltipoo" es negativa <i>temporal</i> — quítala cuando exista <span class="mono">/product/maltipoo/</span>. "barato/economico" no está en la lista: pruébalo el mes 1; si esos términos traen chats que no compran, agrégalos. "adulto" está porque solo vendes cachorros.</div>
+  </div>
+</section>
+
+<!-- ============ ANUNCIOS ============ -->
+<section id="anuncios">
+  <div class="secnum">07</div>
+  <h2>18 anuncios RSA listos para pegar</h2>
+  <p class="seclede">Titulares ≤30 caracteres y descripciones ≤90 (contador junto a cada línea — validados automáticamente). En Google Ads: 2 RSA por grupo; fija un titular de marca en posición 3 si quieres presencia de marca constante. Todos usan solo afirmaciones verificables de tu web.</p>
+
+  <details><summary>Genéricas compra <span class="url">/tienda/</span></summary><div class="inner">
+    <div class="lbl">Titulares</div>
+    <ul class="lines"><li class="cc" data-max="30">Venta de Cachorros en Lima</li><li class="cc" data-max="30">Compra Cachorros Raza Pura</li><li class="cc" data-max="30">Criadero de Cachorros Lima</li><li class="cc" data-max="30">Cachorros de Raza en Lima</li><li class="cc" data-max="30">48 Razas con Precio Publicado</li><li class="cc" data-max="30">Tienda Física en Plaza Norte</li><li class="cc" data-max="30">A 1 Cuadra de Plaza Norte</li><li class="cc" data-max="30">Conócelo Antes de Comprar</li><li class="cc" data-max="30">Compra Segura en Tienda Real</li><li class="cc" data-max="30">Cachorros Entrega Inmediata</li><li class="cc" data-max="30">Separa tu Cachorro con S/500</li><li class="cc" data-max="30">Delivery a Todo el Perú</li><li class="cc" data-max="30">Asesoría por WhatsApp</li><li class="cc" data-max="30">Escríbenos al 955 530 080</li><li class="cc" data-max="30">Central Pets Perú</li></ul>
+    <div class="lbl">Descripciones</div>
+    <ul class="descs"><li class="cc" data-max="90">Criadero y tienda de cachorros en Lima. 48 razas con precio publicado y asesoría directa.</li><li class="cc" data-max="90">Visítanos a una cuadra de Plaza Norte y conoce a tu cachorro antes de comprar.</li><li class="cc" data-max="90">Sepáralo con S/500, recógelo en tienda o recíbelo con delivery a todo el Perú.</li><li class="cc" data-max="90">Empresa 100% peruana con tienda física y WhatsApp 955 530 080. Testimonios reales.</li></ul>
+    <div class="lbl">Rutas visibles</div><p class="mono" style="font-size:13px;">centralpetsperu.com/Cachorros/Lima</p>
+  </div></details>
+
+  <details><summary>Golden Retriever <span class="url">/product/golden-retriever/ · S/2,500</span></summary><div class="inner">
+    <div class="lbl">Titulares</div>
+    <ul class="lines"><li class="cc" data-max="30">Golden Retriever Cachorro</li><li class="cc" data-max="30">Venta de Golden Retriever</li><li class="cc" data-max="30">Golden Retriever a S/2,500</li><li class="cc" data-max="30">Golden Retriever en Lima</li><li class="cc" data-max="30">Precio Publicado: S/2,500</li><li class="cc" data-max="30">Conócelo en Tienda Física</li><li class="cc" data-max="30">A una Cuadra de Plaza Norte</li><li class="cc" data-max="30">Compra Segura en Tienda Real</li><li class="cc" data-max="30">Sepáralo Hoy con S/500</li><li class="cc" data-max="30">Reserva tu Golden Hoy</li><li class="cc" data-max="30">Tu Golden te Espera en Lima</li><li class="cc" data-max="30">Delivery a Todo el Perú</li><li class="cc" data-max="30">Asesoría por WhatsApp</li><li class="cc" data-max="30">Central Pets Perú</li></ul>
+    <div class="lbl">Descripciones</div>
+    <ul class="descs"><li class="cc" data-max="90">Cachorros Golden Retriever a S/2,500 con precio publicado. Asesoría directa por WhatsApp.</li><li class="cc" data-max="90">Visita nuestra tienda a una cuadra de Plaza Norte y conoce a tu Golden antes de comprar.</li><li class="cc" data-max="90">Sepáralo con S/500 y recógelo en tienda o recíbelo en casa con delivery a todo el Perú.</li><li class="cc" data-max="90">Tienda establecida de Grupo Hanover, empresa 100% peruana. WhatsApp 955 530 080.</li></ul>
+    <div class="lbl">Rutas visibles</div><p class="mono" style="font-size:13px;">centralpetsperu.com/Golden/Retriever</p>
+  </div></details>
+
+  <details><summary>Poodle Toy <span class="url">/product/poodle-toy/ · S/2,300</span></summary><div class="inner">
+    <div class="lbl">Titulares</div>
+    <ul class="lines"><li class="cc" data-max="30">Venta de Poodle Toy en Lima</li><li class="cc" data-max="30">Precio Poodle Toy: S/2,300</li><li class="cc" data-max="30">Poodle Toy Rojo en Venta</li><li class="cc" data-max="30">Cachorros Poodle Toy</li><li class="cc" data-max="30">Poodle Toy a S/2,300</li><li class="cc" data-max="30">Precio Publicado sin Sorpresas</li><li class="cc" data-max="30">Mini, Tierno y de Raza</li><li class="cc" data-max="30">Conócelo en Tienda Física</li><li class="cc" data-max="30">A una Cuadra de Plaza Norte</li><li class="cc" data-max="30">Compra Segura en Tienda Real</li><li class="cc" data-max="30">Sepáralo Hoy con S/500</li><li class="cc" data-max="30">Delivery a Todo el Perú</li><li class="cc" data-max="30">Asesoría por WhatsApp</li><li class="cc" data-max="30">Central Pets Perú</li></ul>
+    <div class="lbl">Descripciones</div>
+    <ul class="descs"><li class="cc" data-max="90">Poodle Toy a S/2,300 con precio publicado en la web. Consulta color rojo por WhatsApp.</li><li class="cc" data-max="90">Visítanos a una cuadra de Plaza Norte y conoce a tu Poodle Toy antes de comprar.</li><li class="cc" data-max="90">Sepáralo con S/500 y recógelo en tienda o recíbelo con delivery a todo el Perú.</li><li class="cc" data-max="90">Asesoría directa en cada ficha y atención por WhatsApp 955 530 080. Empresa peruana.</li></ul>
+    <div class="lbl">Rutas visibles</div><p class="mono" style="font-size:13px;">centralpetsperu.com/Poodle/Toy</p>
+  </div></details>
+
+  <details><summary>Teckel / Salchicha <span class="url">/product/salchicha/</span></summary><div class="inner">
+    <div class="lbl">Titulares</div>
+    <ul class="lines"><li class="cc" data-max="30">Cachorro Teckel en Venta</li><li class="cc" data-max="30">Teckel Cachorro en Lima</li><li class="cc" data-max="30">Perro Salchicha en Lima</li><li class="cc" data-max="30">Venta de Perros Salchicha</li><li class="cc" data-max="30">Teckel de Criadero en Lima</li><li class="cc" data-max="30">Precio Publicado en la Web</li><li class="cc" data-max="30">Tu Salchicha te Espera</li><li class="cc" data-max="30">Conócelo en Tienda Física</li><li class="cc" data-max="30">A una Cuadra de Plaza Norte</li><li class="cc" data-max="30">Compra Segura en Tienda Real</li><li class="cc" data-max="30">Sepáralo Hoy con S/500</li><li class="cc" data-max="30">Delivery a Todo el Perú</li><li class="cc" data-max="30">Asesoría por WhatsApp</li><li class="cc" data-max="30">Central Pets Perú</li></ul>
+    <div class="lbl">Descripciones</div>
+    <ul class="descs"><li class="cc" data-max="90">Cachorros Teckel (salchicha) con precio publicado en su ficha y asesoría por WhatsApp.</li><li class="cc" data-max="90">Visítanos a una cuadra de Plaza Norte y conoce a tu Teckel antes de comprar.</li><li class="cc" data-max="90">Sepáralo con S/500 y recógelo en tienda o recíbelo con delivery a todo el Perú.</li><li class="cc" data-max="90">Tienda establecida de Grupo Hanover, 100% peruana. Escríbenos al 955 530 080.</li></ul>
+    <div class="lbl">Rutas visibles</div><p class="mono" style="font-size:13px;">centralpetsperu.com/Teckel/Salchicha</p>
+  </div></details>
+
+  <details><summary>Bulldog Francés <span class="url">/product/bulldog-frances/ · S/4,400 — tu mayor ticket</span></summary><div class="inner">
+    <div class="lbl">Titulares</div>
+    <ul class="lines"><li class="cc" data-max="30">Bulldog Francés Precio Perú</li><li class="cc" data-max="30">Bulldog Francés a S/4,400</li><li class="cc" data-max="30">Cachorro Bulldog Francés</li><li class="cc" data-max="30">Venta de Bulldog Francés</li><li class="cc" data-max="30">Bulldog Francés en Lima</li><li class="cc" data-max="30">Precio Publicado: S/4,400</li><li class="cc" data-max="30">Precio Claro, sin Sorpresas</li><li class="cc" data-max="30">Compra Segura, no Marketplace</li><li class="cc" data-max="30">Frenchie de Tienda Formal</li><li class="cc" data-max="30">Conócelo en Tienda Física</li><li class="cc" data-max="30">A una Cuadra de Plaza Norte</li><li class="cc" data-max="30">Sepáralo Hoy con S/500</li><li class="cc" data-max="30">Delivery a Todo el Perú</li><li class="cc" data-max="30">Asesoría por WhatsApp</li><li class="cc" data-max="30">Central Pets Perú</li></ul>
+    <div class="lbl">Descripciones</div>
+    <ul class="descs"><li class="cc" data-max="90">Bulldog Francés a S/4,400 con precio publicado. Conócelo en tienda antes de comprar.</li><li class="cc" data-max="90">Tienda física a una cuadra de Plaza Norte, empresa 100% peruana de Grupo Hanover.</li><li class="cc" data-max="90">Sepáralo con S/500 y recógelo en tienda o recíbelo con delivery a todo el Perú.</li><li class="cc" data-max="90">Asesoría directa por WhatsApp 955 530 080 y testimonios reales de clientes en la web.</li></ul>
+    <div class="lbl">Rutas visibles</div><p class="mono" style="font-size:13px;">centralpetsperu.com/Bulldog/Frances</p>
+  </div></details>
+
+  <details><summary>Bichón Maltés <span class="url">/product/bichon-maltes/ · S/2,500</span></summary><div class="inner">
+    <div class="lbl">Titulares</div>
+    <ul class="lines"><li class="cc" data-max="30">Bichón Maltés Cachorro</li><li class="cc" data-max="30">Venta de Bichón Maltés</li><li class="cc" data-max="30">Bichón Maltés a S/2,500</li><li class="cc" data-max="30">Bichón Maltés en Lima</li><li class="cc" data-max="30">Precio Publicado: S/2,500</li><li class="cc" data-max="30">Pequeño, Blanco y de Raza</li><li class="cc" data-max="30">Tu Maltés te Espera en Lima</li><li class="cc" data-max="30">Conócelo en Tienda Física</li><li class="cc" data-max="30">A una Cuadra de Plaza Norte</li><li class="cc" data-max="30">Compra Segura en Tienda Real</li><li class="cc" data-max="30">Sepáralo Hoy con S/500</li><li class="cc" data-max="30">Delivery a Todo el Perú</li><li class="cc" data-max="30">Asesoría por WhatsApp</li><li class="cc" data-max="30">Central Pets Perú</li></ul>
+    <div class="lbl">Descripciones</div>
+    <ul class="descs"><li class="cc" data-max="90">Cachorros Bichón Maltés a S/2,500 con precio publicado y asesoría directa por WhatsApp.</li><li class="cc" data-max="90">Visítanos a una cuadra de Plaza Norte y conoce a tu Bichón Maltés antes de comprar.</li><li class="cc" data-max="90">Sepáralo con S/500 y recógelo en tienda o recíbelo con delivery a todo el Perú.</li><li class="cc" data-max="90">Empresa 100% peruana de Grupo Hanover. Escríbenos al WhatsApp 955 530 080.</li></ul>
+    <div class="lbl">Rutas visibles</div><p class="mono" style="font-size:13px;">centralpetsperu.com/Bichon/Maltes</p>
+  </div></details>
+
+  <details><summary>Bichón Frisé <span class="url">/product/bichon-frise/ · S/2,500</span></summary><div class="inner">
+    <div class="lbl">Titulares</div>
+    <ul class="lines"><li class="cc" data-max="30">Bichón Frisé en Venta</li><li class="cc" data-max="30">Cachorro Bichón Frisé</li><li class="cc" data-max="30">Bichón Frisé a S/2,500</li><li class="cc" data-max="30">Bichón Frisé en Lima</li><li class="cc" data-max="30">Precio Publicado: S/2,500</li><li class="cc" data-max="30">Rizado, Alegre y de Raza</li><li class="cc" data-max="30">Tu Frisé te Espera en Lima</li><li class="cc" data-max="30">Conócelo en Tienda Física</li><li class="cc" data-max="30">A una Cuadra de Plaza Norte</li><li class="cc" data-max="30">Compra Segura en Tienda Real</li><li class="cc" data-max="30">Sepáralo Hoy con S/500</li><li class="cc" data-max="30">Delivery a Todo el Perú</li><li class="cc" data-max="30">Asesoría por WhatsApp</li><li class="cc" data-max="30">Central Pets Perú</li></ul>
+    <div class="lbl">Descripciones</div>
+    <ul class="descs"><li class="cc" data-max="90">Cachorros Bichón Frisé a S/2,500 con precio publicado y asesoría directa por WhatsApp.</li><li class="cc" data-max="90">Visítanos a una cuadra de Plaza Norte y conoce a tu Bichón Frisé antes de comprar.</li><li class="cc" data-max="90">Sepáralo con S/500 y recógelo en tienda o recíbelo con delivery a todo el Perú.</li><li class="cc" data-max="90">Tienda física real y testimonios de clientes. Atención por WhatsApp 955 530 080.</li></ul>
+    <div class="lbl">Rutas visibles</div><p class="mono" style="font-size:13px;">centralpetsperu.com/Bichon/Frise</p>
+  </div></details>
+
+  <details><summary>Yorkshire Terrier <span class="url">/product/yorkshire-terrier/</span></summary><div class="inner">
+    <div class="lbl">Titulares</div>
+    <ul class="lines"><li class="cc" data-max="30">Yorkshire Terrier Toy</li><li class="cc" data-max="30">Cachorro Yorkshire Terrier</li><li class="cc" data-max="30">Venta de Yorkshire Terrier</li><li class="cc" data-max="30">Yorkshire Terrier en Lima</li><li class="cc" data-max="30">Yorkie de Criadero en Lima</li><li class="cc" data-max="30">Precio Publicado en la Web</li><li class="cc" data-max="30">Mini, Elegante y de Raza</li><li class="cc" data-max="30">Tu Yorkie te Espera en Lima</li><li class="cc" data-max="30">Conócelo en Tienda Física</li><li class="cc" data-max="30">A una Cuadra de Plaza Norte</li><li class="cc" data-max="30">Compra Segura en Tienda Real</li><li class="cc" data-max="30">Sepáralo Hoy con S/500</li><li class="cc" data-max="30">Delivery a Todo el Perú</li><li class="cc" data-max="30">Asesoría por WhatsApp</li><li class="cc" data-max="30">Central Pets Perú</li></ul>
+    <div class="lbl">Descripciones</div>
+    <ul class="descs"><li class="cc" data-max="90">Cachorros Yorkshire Terrier con precio publicado en su ficha y asesoría por WhatsApp.</li><li class="cc" data-max="90">Visítanos a una cuadra de Plaza Norte y conoce a tu Yorkshire antes de comprar.</li><li class="cc" data-max="90">Sepáralo con S/500 y recógelo en tienda o recíbelo con delivery a todo el Perú.</li><li class="cc" data-max="90">Empresa 100% peruana con tienda física y testimonios reales. WhatsApp 955 530 080.</li></ul>
+    <div class="lbl">Rutas visibles</div><p class="mono" style="font-size:13px;">centralpetsperu.com/Yorkshire/Terrier</p>
+  </div></details>
+
+  <details><summary>Husky Siberiano <span class="url">/product/husky-siberiano/ · S/2,400–2,600</span></summary><div class="inner">
+    <div class="lbl">Titulares</div>
+    <ul class="lines"><li class="cc" data-max="30">Husky Siberiano cachorro</li><li class="cc" data-max="30">Husky Siberiano en Lima</li><li class="cc" data-max="30">Husky desde S/2,400</li><li class="cc" data-max="30">Husky desde S/2,400 en Lima</li><li class="cc" data-max="30">Cachorros Husky con precio</li><li class="cc" data-max="30">Husky con precio publicado</li><li class="cc" data-max="30">Sepáralo hoy con S/500</li><li class="cc" data-max="30">Tienda física en Lima</li><li class="cc" data-max="30">A una cuadra de Plaza Norte</li><li class="cc" data-max="30">Delivery a todo el Perú</li><li class="cc" data-max="30">Asesoría directa WhatsApp</li><li class="cc" data-max="30">Central Pets Perú</li><li class="cc" data-max="30">Visítanos y conócelo</li><li class="cc" data-max="30">Compra segura en tienda</li><li class="cc" data-max="30">Tu Husky te espera en Lima</li></ul>
+    <div class="lbl">Descripciones</div>
+    <ul class="descs"><li class="cc" data-max="90">Husky Siberiano desde S/2,400. Tienda física a una cuadra de Plaza Norte. Visítanos hoy.</li><li class="cc" data-max="90">Sepáralo con S/500 y recógelo en tienda o recíbelo en casa. Delivery a todo el Perú.</li><li class="cc" data-max="90">Asesoría directa al WhatsApp 955 530 080. Precios publicados en cada ficha, sin sorpresas.</li><li class="cc" data-max="90">Criadero y tienda de cachorros en Lima. Empresa peruana con testimonios reales.</li></ul>
+    <div class="lbl">Rutas visibles</div><p class="mono" style="font-size:13px;">centralpetsperu.com/Cachorros/Husky</p>
+  </div></details>
+
+  <details><summary>Rottweiler <span class="url">/product/rottweiler/ · S/1,800</span></summary><div class="inner">
+    <div class="lbl">Titulares</div>
+    <ul class="lines"><li class="cc" data-max="30">Rottweiler venta directa</li><li class="cc" data-max="30">Cachorro Rottweiler S/1,800</li><li class="cc" data-max="30">Rottweiler en Lima</li><li class="cc" data-max="30">Rottweiler a S/1,800</li><li class="cc" data-max="30">Rottweiler con precio claro</li><li class="cc" data-max="30">Sepáralo hoy con S/500</li><li class="cc" data-max="30">Tienda física en Lima</li><li class="cc" data-max="30">A una cuadra de Plaza Norte</li><li class="cc" data-max="30">Delivery a todo el Perú</li><li class="cc" data-max="30">Asesoría directa WhatsApp</li><li class="cc" data-max="30">Central Pets Perú</li><li class="cc" data-max="30">Visítanos y conócelo</li><li class="cc" data-max="30">Compra segura en tienda</li><li class="cc" data-max="30">Tu Rottweiler te espera</li></ul>
+    <div class="lbl">Descripciones</div>
+    <ul class="descs"><li class="cc" data-max="90">Rottweiler a S/1,800 con precio publicado. Tienda física a una cuadra de Plaza Norte.</li><li class="cc" data-max="90">Venta directa en tienda real, no a un desconocido. Visítanos y conoce a tu cachorro.</li><li class="cc" data-max="90">Sepáralo con S/500 y recógelo en tienda o recíbelo en casa. Delivery a todo el Perú.</li><li class="cc" data-max="90">Asesoría directa al WhatsApp 955 530 080. Empresa peruana con testimonios reales.</li></ul>
+    <div class="lbl">Rutas visibles</div><p class="mono" style="font-size:13px;">centralpetsperu.com/Cachorros/Rottweiler</p>
+  </div></details>
+
+  <details><summary>Pastor Alemán <span class="url">/product/pastor-aleman/</span></summary><div class="inner">
+    <div class="lbl">Titulares</div>
+    <ul class="lines"><li class="cc" data-max="30">Pastor Alemán cachorro</li><li class="cc" data-max="30">Cachorros Pastor Alemán</li><li class="cc" data-max="30">Pastor Alemán en Lima</li><li class="cc" data-max="30">Pastor Alemán con precio</li><li class="cc" data-max="30">Precio publicado en la web</li><li class="cc" data-max="30">Sepáralo hoy con S/500</li><li class="cc" data-max="30">Tienda física en Lima</li><li class="cc" data-max="30">A una cuadra de Plaza Norte</li><li class="cc" data-max="30">Delivery a todo el Perú</li><li class="cc" data-max="30">Asesoría directa WhatsApp</li><li class="cc" data-max="30">Central Pets Perú</li><li class="cc" data-max="30">Visítanos y conócelo</li><li class="cc" data-max="30">Compra segura en tienda</li><li class="cc" data-max="30">Tu Pastor Alemán te espera</li></ul>
+    <div class="lbl">Descripciones</div>
+    <ul class="descs"><li class="cc" data-max="90">Cachorros Pastor Alemán con precio publicado en la ficha. Tienda física en Lima Norte.</li><li class="cc" data-max="90">Visítanos a una cuadra de Plaza Norte y conoce a tu cachorro antes de comprar.</li><li class="cc" data-max="90">Sepáralo con S/500 y recógelo en tienda o recíbelo en casa. Delivery a todo el Perú.</li><li class="cc" data-max="90">Asesoría directa al WhatsApp 955 530 080. Empresa peruana con testimonios reales.</li></ul>
+    <div class="lbl">Rutas visibles</div><p class="mono" style="font-size:13px;">centralpetsperu.com/Cachorros/Pastor-Aleman</p>
+  </div></details>
+
+  <details><summary>Labrador (3 colores) <span class="url">/product/labrador-negro/ · S/2,300</span></summary><div class="inner">
+    <div class="lbl">Titulares</div>
+    <ul class="lines"><li class="cc" data-max="30">Labrador Retriever venta</li><li class="cc" data-max="30">Cachorro Labrador S/2,300</li><li class="cc" data-max="30">Labrador en Lima S/2,300</li><li class="cc" data-max="30">Negro, hueso o chocolate</li><li class="cc" data-max="30">Labrador Retriever en Lima</li><li class="cc" data-max="30">Elige el color de tu Labrador</li><li class="cc" data-max="30">Labrador con precio claro</li><li class="cc" data-max="30">Sepáralo hoy con S/500</li><li class="cc" data-max="30">Tienda física en Lima</li><li class="cc" data-max="30">A una cuadra de Plaza Norte</li><li class="cc" data-max="30">Delivery a todo el Perú</li><li class="cc" data-max="30">Asesoría directa WhatsApp</li><li class="cc" data-max="30">Central Pets Perú</li><li class="cc" data-max="30">Visítanos y conócelo</li><li class="cc" data-max="30">Precio publicado en la web</li></ul>
+    <div class="lbl">Descripciones</div>
+    <ul class="descs"><li class="cc" data-max="90">Labrador Retriever a S/2,300 en negro, hueso o chocolate. Precio publicado en cada ficha.</li><li class="cc" data-max="90">Tienda física a una cuadra de Plaza Norte. Visítanos y conoce a tu cachorro en persona.</li><li class="cc" data-max="90">Sepáralo con S/500 y recógelo en tienda o recíbelo en casa. Delivery a todo el Perú.</li><li class="cc" data-max="90">Asesoría directa al WhatsApp 955 530 080. Empresa peruana con testimonios reales.</li></ul>
+    <div class="lbl">Rutas visibles</div><p class="mono" style="font-size:13px;">centralpetsperu.com/Cachorros/Labrador</p>
+  </div></details>
+
+  <details><summary>Cocker Spaniel <span class="url">/product/cocker-spaniel/ · S/1,800</span></summary><div class="inner">
+    <div class="lbl">Titulares</div>
+    <ul class="lines"><li class="cc" data-max="30">Cocker Spaniel cachorro</li><li class="cc" data-max="30">Cocker Spaniel a S/1,800</li><li class="cc" data-max="30">Cocker Spaniel en Lima</li><li class="cc" data-max="30">Cachorros Cocker S/1,800</li><li class="cc" data-max="30">Cocker con precio publicado</li><li class="cc" data-max="30">Sepáralo hoy con S/500</li><li class="cc" data-max="30">Tienda física en Lima</li><li class="cc" data-max="30">A una cuadra de Plaza Norte</li><li class="cc" data-max="30">Delivery a todo el Perú</li><li class="cc" data-max="30">Asesoría directa WhatsApp</li><li class="cc" data-max="30">Central Pets Perú</li><li class="cc" data-max="30">Visítanos y conócelo</li><li class="cc" data-max="30">Compra segura en tienda</li><li class="cc" data-max="30">Tu Cocker te espera en Lima</li></ul>
+    <div class="lbl">Descripciones</div>
+    <ul class="descs"><li class="cc" data-max="90">Cocker Spaniel a S/1,800 con precio publicado. Tienda física a una cuadra de Plaza Norte.</li><li class="cc" data-max="90">Visítanos y conoce a tu cachorro en persona. Asesoría directa al WhatsApp 955 530 080.</li><li class="cc" data-max="90">Sepáralo con S/500 y recógelo en tienda o recíbelo en casa. Delivery a todo el Perú.</li><li class="cc" data-max="90">Compra segura en tienda establecida de Lima. Empresa peruana con testimonios reales.</li></ul>
+    <div class="lbl">Rutas visibles</div><p class="mono" style="font-size:13px;">centralpetsperu.com/Cachorros/Cocker-Spaniel</p>
+  </div></details>
+
+  <details><summary>Beagle Tricolor <span class="url">/product/beagle-tricolor/ · S/2,400</span></summary><div class="inner">
+    <div class="lbl">Titulares</div>
+    <ul class="lines"><li class="cc" data-max="30">Beagle tricolor cachorro</li><li class="cc" data-max="30">Beagle tricolor S/2,400</li><li class="cc" data-max="30">Beagle tricolor en Lima</li><li class="cc" data-max="30">Cachorros Beagle con precio</li><li class="cc" data-max="30">Beagle con precio publicado</li><li class="cc" data-max="30">Sepáralo hoy con S/500</li><li class="cc" data-max="30">Tienda física en Lima</li><li class="cc" data-max="30">A una cuadra de Plaza Norte</li><li class="cc" data-max="30">Delivery a todo el Perú</li><li class="cc" data-max="30">Asesoría directa WhatsApp</li><li class="cc" data-max="30">Central Pets Perú</li><li class="cc" data-max="30">Visítanos y conócelo</li><li class="cc" data-max="30">Compra segura en tienda</li><li class="cc" data-max="30">Tu Beagle te espera en Lima</li></ul>
+    <div class="lbl">Descripciones</div>
+    <ul class="descs"><li class="cc" data-max="90">Beagle tricolor a S/2,400 con precio publicado. Tienda física a una cuadra de Plaza Norte.</li><li class="cc" data-max="90">Visítanos en San Martín de Porres y conoce a tu Beagle antes de comprar. Atención directa.</li><li class="cc" data-max="90">Sepáralo con S/500 y recógelo en tienda o recíbelo en casa. Delivery a todo el Perú.</li><li class="cc" data-max="90">Asesoría directa al WhatsApp 955 530 080. Empresa peruana con testimonios reales.</li></ul>
+    <div class="lbl">Rutas visibles</div><p class="mono" style="font-size:13px;">centralpetsperu.com/Cachorros/Beagle</p>
+  </div></details>
+
+  <details><summary>Chihuahua <span class="url">/product/chihuahua/ · S/2,500</span></summary><div class="inner">
+    <div class="lbl">Titulares</div>
+    <ul class="lines"><li class="cc" data-max="30">Chihuahua cabeza manzana</li><li class="cc" data-max="30">Chihuahua cachorro S/2,500</li><li class="cc" data-max="30">Chihuahua en venta en Lima</li><li class="cc" data-max="30">Chihuahua a S/2,500</li><li class="cc" data-max="30">Chihuahua con precio claro</li><li class="cc" data-max="30">Sepáralo hoy con S/500</li><li class="cc" data-max="30">Tienda física en Lima</li><li class="cc" data-max="30">A una cuadra de Plaza Norte</li><li class="cc" data-max="30">Delivery a todo el Perú</li><li class="cc" data-max="30">Asesoría directa WhatsApp</li><li class="cc" data-max="30">Central Pets Perú</li><li class="cc" data-max="30">Visítanos y conócelo</li><li class="cc" data-max="30">Compra segura en tienda</li><li class="cc" data-max="30">Tu Chihuahua te espera</li></ul>
+    <div class="lbl">Descripciones</div>
+    <ul class="descs"><li class="cc" data-max="90">Chihuahua cabeza manzana a S/2,500 con precio publicado. Tienda a un paso de Plaza Norte.</li><li class="cc" data-max="90">Visítanos y conoce a tu cachorro en persona. Asesoría directa al WhatsApp 955 530 080.</li><li class="cc" data-max="90">Sepáralo con S/500 y recógelo en tienda o recíbelo en casa. Delivery a todo el Perú.</li><li class="cc" data-max="90">Compra segura en tienda establecida de Lima. Empresa peruana con testimonios reales.</li></ul>
+    <div class="lbl">Rutas visibles</div><p class="mono" style="font-size:13px;">centralpetsperu.com/Cachorros/Chihuahua</p>
+  </div></details>
+
+  <details><summary>Shih Tzu <span class="url">/product/shitzu/</span></summary><div class="inner">
+    <div class="lbl">Titulares</div>
+    <ul class="lines"><li class="cc" data-max="30">Shih Tzu venta en Lima</li><li class="cc" data-max="30">Cachorro Shih Tzu en Lima</li><li class="cc" data-max="30">Cachorros Shih Tzu</li><li class="cc" data-max="30">Shih Tzu con precio en web</li><li class="cc" data-max="30">Precio publicado en la web</li><li class="cc" data-max="30">Sepáralo hoy con S/500</li><li class="cc" data-max="30">Tienda física en Lima</li><li class="cc" data-max="30">A una cuadra de Plaza Norte</li><li class="cc" data-max="30">Delivery a todo el Perú</li><li class="cc" data-max="30">Asesoría directa WhatsApp</li><li class="cc" data-max="30">Central Pets Perú</li><li class="cc" data-max="30">Visítanos y conócelo</li><li class="cc" data-max="30">Compra segura en tienda</li><li class="cc" data-max="30">Tu Shih Tzu te espera</li></ul>
+    <div class="lbl">Descripciones</div>
+    <ul class="descs"><li class="cc" data-max="90">Cachorros Shih Tzu con precio publicado en la ficha. Tienda física cerca de Plaza Norte.</li><li class="cc" data-max="90">Visítanos y conoce a tu cachorro en persona. Asesoría directa al WhatsApp 955 530 080.</li><li class="cc" data-max="90">Sepáralo con S/500 y recógelo en tienda o recíbelo en casa. Delivery a todo el Perú.</li><li class="cc" data-max="90">Empresa 100% peruana con tienda establecida y testimonios reales de clientes en la web.</li></ul>
+    <div class="lbl">Rutas visibles</div><p class="mono" style="font-size:13px;">centralpetsperu.com/Cachorros/Shih-Tzu</p>
+  </div></details>
+
+  <details><summary>Pug <span class="url">/product/pug/ · clásico y negro</span></summary><div class="inner">
+    <div class="lbl">Titulares</div>
+    <ul class="lines"><li class="cc" data-max="30">Pug cachorro en venta</li><li class="cc" data-max="30">Cachorros Pug en Lima</li><li class="cc" data-max="30">Pug y Pug negro en Lima</li><li class="cc" data-max="30">Pug con precio publicado</li><li class="cc" data-max="30">Elige tu Pug: clásico o negro</li><li class="cc" data-max="30">Sepáralo hoy con S/500</li><li class="cc" data-max="30">Tienda física en Lima</li><li class="cc" data-max="30">A una cuadra de Plaza Norte</li><li class="cc" data-max="30">Delivery a todo el Perú</li><li class="cc" data-max="30">Asesoría directa WhatsApp</li><li class="cc" data-max="30">Central Pets Perú</li><li class="cc" data-max="30">Visítanos y conócelo</li><li class="cc" data-max="30">Compra segura en tienda</li><li class="cc" data-max="30">Tu Pug te espera en Lima</li></ul>
+    <div class="lbl">Descripciones</div>
+    <ul class="descs"><li class="cc" data-max="90">Cachorros Pug clásico y Pug negro con precio publicado en cada ficha. Conócelos en tienda.</li><li class="cc" data-max="90">Tienda física a una cuadra de Plaza Norte. Visítanos y conoce a tu cachorro en persona.</li><li class="cc" data-max="90">Sepáralo con S/500 y recógelo en tienda o recíbelo en casa. Delivery a todo el Perú.</li><li class="cc" data-max="90">Asesoría directa al WhatsApp 955 530 080. Empresa peruana con testimonios reales.</li></ul>
+    <div class="lbl">Rutas visibles</div><p class="mono" style="font-size:13px;">centralpetsperu.com/Cachorros/Pug</p>
+  </div></details>
+
+  <details><summary>Schnauzer Miniatura <span class="url">/product/schnauzer/</span></summary><div class="inner">
+    <div class="lbl">Titulares</div>
+    <ul class="lines"><li class="cc" data-max="30">Schnauzer miniatura venta</li><li class="cc" data-max="30">Cachorro Schnauzer en Lima</li><li class="cc" data-max="30">Schnauzer miniatura en Lima</li><li class="cc" data-max="30">Schnauzer con precio en web</li><li class="cc" data-max="30">Precio publicado en la web</li><li class="cc" data-max="30">Sepáralo hoy con S/500</li><li class="cc" data-max="30">Tienda física en Lima</li><li class="cc" data-max="30">A una cuadra de Plaza Norte</li><li class="cc" data-max="30">Delivery a todo el Perú</li><li class="cc" data-max="30">Asesoría directa WhatsApp</li><li class="cc" data-max="30">Central Pets Perú</li><li class="cc" data-max="30">Visítanos y conócelo</li><li class="cc" data-max="30">Compra segura en tienda</li><li class="cc" data-max="30">Tu Schnauzer te espera</li></ul>
+    <div class="lbl">Descripciones</div>
+    <ul class="descs"><li class="cc" data-max="90">Schnauzer miniatura con precio publicado en la ficha. Tienda física cerca de Plaza Norte.</li><li class="cc" data-max="90">Visítanos en San Martín de Porres y conoce a tu cachorro en persona antes de comprar.</li><li class="cc" data-max="90">Sepáralo con S/500 y recógelo en tienda o recíbelo en casa. Delivery a todo el Perú.</li><li class="cc" data-max="90">Asesoría directa al WhatsApp 955 530 080. Empresa peruana con testimonios reales.</li></ul>
+    <div class="lbl">Rutas visibles</div><p class="mono" style="font-size:13px;">centralpetsperu.com/Cachorros/Schnauzer</p>
+  </div></details>
+</section>
+
+<!-- ============ EXTENSIONES ============ -->
+<section id="extensiones">
+  <div class="secnum">08</div>
+  <h2>Extensiones (recursos) de la cuenta</h2>
+  <p class="seclede">Los competidores sin dirección ni precios públicos no pueden usar extensiones de ubicación ni de precio — tú sí. Configurar a nivel de cuenta.</p>
+
+  <h3>Enlaces de sitio (sitelinks)</h3>
+  <div class="tablewrap"><table>
+    <tr><th>Texto</th><th>Descripción 1</th><th>Descripción 2</th><th>URL</th></tr>
+    <tr><td>Catálogo de Cachorros</td><td>48 razas con precio publicado</td><td>Fotos reales de cada cachorro</td><td class="mono">/tienda/</td></tr>
+    <tr><td>Razas Pequeñas</td><td>Poodle Toy, Shih Tzu y más</td><td>Ideales para departamento</td><td class="mono">/product-category/razas-pequenas/</td></tr>
+    <tr><td>Razas Miniatura</td><td>Chihuahua, Yorkshire, Pomerania</td><td>Fotos y precios en cada ficha</td><td class="mono">/product-category/razas-miniatura/</td></tr>
+    <tr><td>Razas Medianas</td><td>Beagle, Cocker, Bulldog y más</td><td>Cocker Spaniel desde S/1,800</td><td class="mono">/product-category/razas-medianas/</td></tr>
+    <tr><td>Razas Grandes</td><td>Golden, Labrador, Pastor Alemán</td><td>Rottweiler desde S/1,800</td><td class="mono">/product-category/razas-grandes/</td></tr>
+    <tr><td>Nuestra Tienda Física</td><td>A una cuadra de Plaza Norte</td><td>San Roman 400, Urb. Palao, SMP</td><td class="mono">/nosotros/</td></tr>
+    <tr><td>Formas de Pago</td><td>Paga online o en tienda física</td><td>Reserva tu cachorro con S/500</td><td class="mono">/forma-de-pago/</td></tr>
+    <tr><td>Nuestros Servicios</td><td>Delivery a todo el Perú</td><td>Asesoría directa por WhatsApp</td><td class="mono">/servicios/</td></tr>
+  </table></div>
+
+  <h3>Textos destacados (callouts)</h3>
+  <div class="chips"><span>Tienda física en Lima</span><span>Delivery a todo el Perú</span><span>48 razas disponibles</span><span>Precios publicados</span><span>Reserva con S/500</span><span>Asesoría personalizada</span><span>A 1 cuadra Plaza Norte</span><span>Empresa 100% peruana</span><span>Atención por WhatsApp</span><span>Recojo en tienda</span></div>
+
+  <h3>Extracto de sitio + llamada + promoción</h3>
+  <div class="grid2">
+    <div class="card" style="font-size:14px;"><b>Extracto de sitio</b> — encabezado "Tipos": Golden Retriever, Bulldog Francés, Poodle Toy, Husky Siberiano, Bichón Maltés, Labrador Retriever, Yorkshire Terrier, Beagle Tricolor, Pastor Alemán, Shih Tzu.<br><br><b>Llamada:</b> +51 955 530 080 a nivel de cuenta, con informe de llamadas activado, programada <b>solo en horario de atención</b> (un clic de llamada sin respuesta es plata perdida).</div>
+    <div class="card" style="font-size:14px;"><b>Promoción (validar antes de activar):</b> el sitio hoy no publica promos. Recomendada: <b>"Delivery gratis en Lima" por tiempo limitado</b> — neutraliza el "envío gratis" de Premium Kennel sin posicionarte como barato. Alternativa: Día del Niño (16-ago). Nunca descontar la reserva de S/500: comunicarla siempre como beneficio ("separa tu cachorro hoy"), no como costo.</div>
+  </div>
+</section>
+
+<!-- ============ MEDICION ============ -->
+<section id="medicion">
+  <div class="secnum">09</div>
+  <h2>Medición: la parte que decide si esto funciona</h2>
+  <p class="seclede">Tu venta se cierra por WhatsApp y con reservas de S/500. Si Google no ve esas conversiones, optimiza hacia clics baratos en vez de compradores. <b>Nada de esto es opcional y va antes de gastar un sol.</b></p>
+
+  <h3>Conversiones a crear</h3>
+  <div class="tablewrap"><table>
+    <tr><th>Conversión</th><th>Rol</th><th>Valor</th><th>Cómo se mide</th></tr>
+    <tr><td><b>Clic a WhatsApp</b></td><td><span class="pill ok">Primaria</span></td><td class="num">S/240</td><td>GTM: clic en enlaces wa.me / api.whatsapp.com. Valor = ticket promedio S/2,400 × 10% de cierre estimado; ajustar con tu tasa real a los 30-60 días.</td></tr>
+    <tr><td><b>Reserva S/500 (WooCommerce)</b></td><td><span class="pill ok">Primaria</span></td><td class="num">S/500 real</td><td>Evento purchase de Woo vía plugin GTM4WP, con valor dinámico, transaction_id y Enhanced Conversions (email/teléfono del checkout).</td></tr>
+    <tr><td><b>Clic para llamar (tel:)</b></td><td><span class="pill ok">Primaria móvil</span></td><td class="num">S/240</td><td>GTM: clic en enlaces tel:. Requisito: que el 955 530 080 sea enlace clicable en header, footer y fichas.</td></tr>
+    <tr><td>Llamadas desde el anuncio</td><td><span class="pill mid">Secundaria</span></td><td class="num">S/240</td><td>Conversión de llamada de Google Ads con duración mínima 60 s (filtra curiosos).</td></tr>
+    <tr><td>Formulario enviado</td><td><span class="pill mid">Secundaria</span></td><td class="num">S/120</td><td>Evento del plugin de formularios (nunca el trigger genérico de GTM, dispara en falso).</td></tr>
+    <tr><td>Añadir al carrito / checkout</td><td><span class="pill mid">Secundaria</span></td><td class="num">S/25–50</td><td>Eventos de GTM4WP; alimentan audiencias de remarketing, nunca primarias.</td></tr>
+  </table></div>
+
+  <details><summary>Instalación paso a paso (GTM + GA4 + Google Ads en WordPress)</summary><div class="inner">
+    <ol class="steps">
+      <li><b>Instalar GTM</b> — crear contenedor en tagmanager.google.com e instalar el plugin <b>GTM4WP</b>; en Integración → WooCommerce activar "Track enhanced e-commerce" y "Google Ads remarketing".</li>
+      <li><b>GA4</b> — crear propiedad, etiqueta de Google en GTM con trigger "Todas las páginas"; desactivar la medición mejorada de clics salientes (evita duplicar WhatsApp).</li>
+      <li><b>Variables de clic</b> — habilitar Click URL, Click Element, Click Classes y Page Path en GTM.</li>
+      <li><b>Estandarizar WhatsApp</b> — todos los botones del sitio al formato <span class="mono">wa.me/51955530080?text=Hola,%20me%20interesa%20el%20[raza]</span>; luego un trigger "Clic - Solo enlaces" con regex <span class="mono">wa\.me|api\.whatsapp\.com|whatsapp:</span>.</li>
+      <li><b>Tags de WhatsApp</b> — evento GA4 <span class="mono">clic_whatsapp</span> + conversión de Google Ads (categoría Contacto, S/240, recuento "una") + tag <b>Conversion Linker</b> en todas las páginas (obligatorio).</li>
+      <li><b>Clic para llamar</b> — trigger Click URL empieza con <span class="mono">tel:</span> → evento GA4 + conversión Ads S/240.</li>
+      <li><b>Formulario</b> — con Contact Form 7: listener del evento <span class="mono">wpcf7mailsent</span> → dataLayer → conversión secundaria S/120.</li>
+      <li><b>Reserva S/500</b> — conversión "Compra" con valor dinámico del purchase de Woo, moneda PEN, transaction_id. Probar con una reserva real.</li>
+      <li><b>Enhanced Conversions</b> — activar en cada acción vía GTM con email/teléfono del checkout (formato +51…).</li>
+      <li><b>Vincular GA4 ↔ Google Ads</b> — etiquetado automático (GCLID) activado; importar de GA4 solo lo que no se mida con tag directo.</li>
+      <li><b>Jerarquía</b> — primarias: WhatsApp, Reserva, Llamada. Todo lo demás secundario. Primeras 4-6 semanas sin tCPA.</li>
+      <li><b>QA</b> — GTM Preview probando cada clic en móvil; verificar GA4 DebugView y estado "Reciente" en Ads; revisar a las 48 h.</li>
+    </ol>
+  </div></details>
+
+  <h3>Cambios en la web que multiplican la campaña</h3>
+  <div class="grid2">
+    <div class="card" style="font-size:14px;"><b>📱 WhatsApp flotante con mensaje precargado por raza</b><br>El 80%+ del tráfico será móvil. Botón flotante (plugin Joinchat) que abre el chat con "Hola, me interesa el Golden Retriever" ya escrito: menos fricción, vendedor sabe qué cachorro preguntan, y un solo trigger de GTM lo mide todo. Sumar una <b>barra fija inferior en móvil</b> con [WhatsApp] y [Reservar S/500].</div>
+    <div class="card" style="font-size:14px;"><b>📹 Fotos y video del cachorro real, con fecha</b><br>"Camada disponible — video del 28/07" es el mayor diferenciador contra las estafas del rubro. Reduce la pregunta #1 del chat ("¿tienen fotos reales?") y convierte el clic que ya pagaste.</div>
+    <div class="card" style="font-size:14px;"><b>💲 Precio y reserva arriba del fold</b><br>Precio visible pre-califica el clic: quien escribe ya aceptó el precio. Junto al botón: "S/500 aseguran tu cachorro, el saldo al recogerlo". Llevar 2-3 testimonios de la home a las fichas + sello Grupo Hanover + dirección con mapa.</div>
+    <div class="card" style="font-size:14px;"><b>⚡ Velocidad WordPress</b><br>Cada clic se cobra antes de que cargue la página. Imágenes a WebP (Smush/ShortPixel), caché (LiteSpeed/WP Rocket), lazy-load. Meta: LCP &lt; 2.5 s en móvil. Un sitio lento además paga CPC más caro por nivel de calidad bajo.</div>
+  </div>
+
+  <div class="good"><b>Quick wins de esta semana:</b> (1) estandarizar enlaces de WhatsApp y hacer clicable el teléfono — 1 hora; (2) instalar GTM4WP + GA4 + Conversion Linker; (3) crear y probar las 2 conversiones primarias mínimas; (4) cargar la lista negativa; (5) botón flotante de WhatsApp; (6) WebP + caché en las 10 fichas top; (7) precio + reserva + testimonio en esas mismas fichas.</div>
+</section>
+
+<!-- ============ PRESUPUESTO ============ -->
+<section id="presupuesto">
+  <div class="secnum">10</div>
+  <h2>Presupuesto, pujas y calendario de 90 días</h2>
+  <p class="seclede">Tres escenarios con la matemática a la vista (CPC estimado S/1.50; todas las proyecciones son estimaciones para planificar, no promesas — los números reales salen de las primeras 2 semanas de campaña).</p>
+
+  <div class="grid3">
+    <div class="scenario"><span class="tag">Conservador</span><span class="price">S/35<span style="font-size:14px; color:var(--muted);">/día</span></span>
+      <p>~700 clics/mes → <b>~28 leads</b> → 3-4 ventas. Punto de equilibrio: 1 venta/mes. Sirve para validar tracking y mensajes, pero el aprendizaje de Google tarda 6-8 semanas.</p></div>
+    <div class="scenario reco"><span class="tag">★ Recomendado</span><span class="price">S/85<span style="font-size:14px; color:var(--muted);">/día</span></span>
+      <p>~1,700 clics/mes → <b>~85 leads</b> (3/día) → ~10 ventas ≈ S/24,000 (ROAS ~9x). Alcanza el volumen que el Smart Bidding necesita (30-50 conversiones/mes) en el primer mes. Equilibrio: 3 ventas/mes.</p></div>
+    <div class="scenario"><span class="tag">Agresivo</span><span class="price">S/150+<span style="font-size:14px; color:var(--muted);">/día</span></span>
+      <p>~2,500 clics/mes → <b>125-150 leads</b> → 15-18 ventas ≈ S/36-43 mil. Solo desde el mes 2-3 con CPL ≤ S/35 probado, WhatsApp respondiendo en &lt;5 min y stock para 15+ entregas/mes.</p></div>
+  </div>
+
+  <h3>Ruta de pujas</h3>
+  <div class="tablewrap"><table>
+    <tr><th>Fase</th><th>Estrategia</th><th>Cuándo cambiar</th></tr>
+    <tr><td><b>1. Aprendizaje</b><br><small>sem. 1-4/6</small></td><td>Maximizar clics con CPC máx S/2.00-2.50 (S/3.50 solo en premium). Revisar términos de búsqueda 2×/semana.</td><td>Al acumular 30+ conversiones en 30 días.</td></tr>
+    <tr><td><b>2. Conversiones</b><br><small>mes 2</small></td><td>Maximizar conversiones sin objetivo 2-3 semanas → luego tCPA = CPL real +10-15%, bajando 10% cada 2-3 semanas. Nunca recortar el tCPA más de 15% de golpe.</td><td>tCPA con 30-50 conv./mes sostenidas. Si el volumen cae &gt;30%, subir tCPA 15%.</td></tr>
+    <tr><td><b>3. Valor</b><br><small>mes 4-6</small></td><td>tROAS (~700%) importando ventas cerradas por WhatsApp como conversiones offline con su monto real — hace que Google persiga compradores de Bulldog S/4,400, no el lead más barato.</td><td>Solo con 50+ conversiones con valor/mes. Quedarse en tCPA también es válido.</td></tr>
+  </table></div>
+
+  <h3>Segmentación</h3>
+  <div class="grid2">
+    <div class="card" style="font-size:14px;"><b>📍 Geo:</b> Campaña Lima Metropolitana + Callao (70%) con opción "presencia" y extensión de ubicación · Campaña Provincias (30%): Arequipa, Trujillo, Chiclayo, Piura, Cusco, Huancayo, Ica — no "todo Perú" de entrada. Expandir según regiones con CPL ≤ S/40.</div>
+    <div class="card" style="font-size:14px;"><b>🕐 Horarios:</b> 24/7 las primeras 4 semanas (datos reales, no supuestos); luego -30/50% de madrugada y +10-15% en la franja donde el WhatsApp responde en minutos. Regla de oro: nunca pautar fuerte cuando nadie contesta.</div>
+    <div class="card" style="font-size:14px;"><b>📱 Dispositivos:</b> móvil +10-20% desde el día 1 (esperado 75-85% del tráfico); desktop en observación; tablets -20-30%.</div>
+    <div class="card" style="font-size:14px;"><b>👥 Audiencias (observación):</b> "En el mercado: productos para mascotas" (suele ser la mejor), amantes de mascotas, RLSA visitantes 30 días (+20-30% puja), visitantes de fichas sin contactar 14 días (base del remarketing del mes 2), mudanza reciente.</div>
+  </div>
+
+  <h3>Calendario de 90 días</h3>
+  <div class="timeline">
+    <div class="t"><b>Semanas 1-2 — Cimientos</b>
+      <ul><li>Medición completa instalada y probada ANTES de activar nada</li><li>Crear las 5 campañas + lista negativa + extensiones</li><li>Lanzar con Maximizar clics; revisar términos de búsqueda a las 72 h</li></ul></div>
+    <div class="t"><b>Semanas 3-4 — Limpieza</b>
+      <ul><li>Términos de búsqueda 2×/semana: negativizar lo informacional</li><li>Regla de pausa: keyword con S/60-80 gastados y 0 leads → pausar o -30% CPC</li><li>Test A/B: precio en anuncio vs sin precio; "Plaza Norte" vs "delivery"</li><li>Checkpoint: ¿30+ conversiones? → Maximizar conversiones. ¿CPL &gt; S/60? → arreglar landing/velocidad antes de tocar pujas</li></ul></div>
+    <div class="t"><b>Mes 2 — Smart Bidding y remarketing</b>
+      <ul><li>tCPA en campañas maduras; escalar ganadoras +20% cada 2 semanas</li><li>Remarketing Display/Demand Gen a visitantes sin contacto (S/10-15/día)</li><li>Iniciar registro manual: lead → raza → ¿compró? → monto (insumo del tROAS)</li></ul></div>
+    <div class="t"><b>Mes 3 — Escala y valor</b>
+      <ul><li>Consolidar tCPA S/25-35; subir hacia S/120-150/día si el CPL aguanta</li><li>Importar conversiones offline; evaluar tROAS ~700-800%</li><li>YouTube Shorts / Demand Gen con video de cachorros reales</li><li>Activar provincias ganadoras y razas de cola larga (Corgi, Samoyedo, Pomerania…)</li><li>Informe 90 días: CPL y cierre por raza, ROAS real, presupuesto del trimestre 2 (regla: reinvertir 10-15% de los ingresos de Ads)</li></ul></div>
+  </div>
+
+  <h3>KPIs y metas</h3>
+  <div class="tablewrap"><table class="kpitable">
+    <tr><th>KPI</th><th>Meta</th></tr>
+    <tr><td>CTR campañas de raza</td><td>≥ 5% mes 1 · ≥ 7% mes 3</td></tr>
+    <tr><td>CPC promedio</td><td>S/1.20–1.80 (alerta sostenida &gt; S/2.50 fuera de premium)</td></tr>
+    <tr><td>Tasa clic → lead WhatsApp</td><td>≥ 4% mes 1 · ≥ 5-6% mes 2+ (si &lt; 3%, el problema es la landing, no la puja)</td></tr>
+    <tr><td>Costo por lead</td><td>≤ S/40 mes 1 · ≤ S/30 mes 3</td></tr>
+    <tr><td>Cierre lead → venta</td><td>10-15% (si &lt; 8%: responder en &lt; 5 min, enviar video, invitar a tienda)</td></tr>
+    <tr><td>Ventas/mes por Ads</td><td>Mes 1: 2-4 · Mes 2: 6-8 · Mes 3: 9-12</td></tr>
+    <tr><td>Costo por venta (CAC)</td><td>≤ S/300 (~12% del ticket promedio)</td></tr>
+    <tr><td>ROAS</td><td>≥ 6x meses 1-2 · ≥ 8-9x mes 3</td></tr>
+    <tr><td><b>Cuota de impresiones top razas en Lima</b></td><td><b>≥ 60% al mes 3 — la métrica que dice si vas camino al #1</b></td></tr>
+  </table></div>
+</section>
+
+<!-- ============ CHECKLIST ============ -->
+<section id="checklist">
+  <div class="secnum">11</div>
+  <h2>Checklist de lanzamiento — en este orden</h2>
+  <ol class="steps">
+    <li><b>Web primero (días 1-5):</b> enlaces de WhatsApp estandarizados, teléfono clicable, botón flotante, precio+reserva+testimonio en las 10 fichas top, WebP + caché.</li>
+    <li><b>Medición (días 2-4):</b> GTM4WP + GA4 + conversiones de WhatsApp, llamada y reserva, probadas en móvil con Tag Assistant.</li>
+    <li><b>Cuenta Google Ads (día 5):</b> crearla con datos reales del negocio e iniciar la verificación del anunciante de inmediato (RUC, razón social, dirección).</li>
+    <li><b>Cargar estructura (días 5-7):</b> 5 campañas, grupos por raza, keywords en frase/exacta, lista negativa compartida, extensiones completas.</li>
+    <li><b>Cargar los 18 RSA</b> de la sección 07 (2 por grupo donde haya volumen).</li>
+    <li><b>Lanzar</b> con el presupuesto elegido (sugerido: empezar S/85/día) en Maximizar clics con CPC máx S/2.50.</li>
+    <li><b>Rutina fija:</b> términos de búsqueda 2×/semana el primer mes; responder WhatsApp en &lt; 5 minutos en horario de campaña.</li>
+    <li><b>Registro de ventas:</b> hoja simple lead → raza → ¿compró? → monto, desde el día 1. Es el combustible del tROAS del mes 3.</li>
+    <li><b>Mes 2:</b> Smart Bidding + remarketing. <b>Mes 3:</b> escalar, YouTube, provincias.</li>
+    <li><b>Pendiente de negocio:</b> crear la ficha de Maltipoo (hay demanda sin atender) y definir la garantía sanitaria por escrito — sería la mejor del mercado formal peruano y un titular de anuncio inmejorable.</li>
+  </ol>
+</section>
+
+<footer class="foot">
+  Plan elaborado en agosto de 2026 con investigación de políticas en fuentes oficiales de Google, análisis de 8 competidores peruanos y los datos reales del catálogo de centralpetsperu.com. Los CPC, tasas de conversión y proyecciones de ventas son <b>estimaciones para planificar</b>: los números definitivos saldrán del Planificador de Palabras Clave y de las primeras 2-4 semanas de campaña. Validar la promoción y la garantía con el dueño antes de publicarlas.
+</footer>
+
+</div>
+
+<script>
+  // Contador de caracteres junto a cada línea de anuncio
+  document.querySelectorAll('.cc').forEach(function(el){
+    var n = el.textContent.trim().length;
+    var max = parseInt(el.getAttribute('data-max') || '30', 10);
+    var s = document.createElement('span');
+    s.className = 'count' + (n > max ? ' over' : '');
+    s.textContent = n + '/' + max;
+    el.appendChild(s);
+  });
+  // Botones de copiar
+  document.querySelectorAll('.copybtn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var target = document.getElementById(btn.getAttribute('data-copy'));
+      if (!target) return;
+      navigator.clipboard.writeText(target.innerText).then(function(){
+        var prev = btn.textContent;
+        btn.textContent = '✓ Copiado';
+        setTimeout(function(){ btn.textContent = prev; }, 1800);
+      });
+    });
+  });
+</script>
+<button class="themebtn" id="themebtn" type="button" aria-label="Cambiar tema claro u oscuro">◐ Tema</button>
+<script>
+  (function(){
+    var root = document.documentElement, btn = document.getElementById('themebtn');
+    var saved = null;
+    try { saved = localStorage.getItem('cp-theme'); } catch(e){}
+    if (saved) root.setAttribute('data-theme', saved);
+    btn.addEventListener('click', function(){
+      var dark = root.getAttribute('data-theme') === 'dark' ||
+                 (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      var next = dark ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem('cp-theme', next); } catch(e){}
+    });
+  })();
+</script>
+</body>
+</html>
